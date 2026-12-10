@@ -1,0 +1,1 @@
+function r(n,s,e){if(!n.table(s,e))return{owned:!1,open:0,prongs:0,cap:9,canOpen:e===0||!!n.table(s,e-1)};const t=n.gate(s,e),a=n.lines(s,e);return{owned:!0,gate:t.state,left:t.left,prongs:t.state==="passed"?3:t.invites,open:a.filter(o=>o.open).length,lines:a.map(o=>o.open?"on":o.closedForever?"x":"off"),cap:t.state==="failed"?3:9,friends:n.personalOn(s,e)}}export{r as s};
