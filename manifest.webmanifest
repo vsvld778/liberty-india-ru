@@ -1,9 +1,9 @@
 {
   "id": "./",
-  "name": "Liberty India · Личный кабинет",
+  "name": "Liberty India International Club",
   "short_name": "Liberty India",
-  "description": "Русская демоверсия Liberty India с примерами игровых данных.",
-  "lang": "ru",
+  "description": "Aapka Liberty India cabinet. Apni tables, team, wallet aur academy dekhein. Demo data shaamil hai.",
+  "lang": "hi-Latn",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -36,7 +36,7 @@
   ],
   "shortcuts": [
     {
-      "name": "Кошелёк",
+      "name": "Wallet",
       "url": "./#/wallet",
       "icons": [
         {
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "name": "Команда",
+      "name": "Team",
       "url": "./#/team",
       "icons": [
         {
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "name": "Статус",
+      "name": "Status",
       "url": "./#/status",
       "icons": [
         {
