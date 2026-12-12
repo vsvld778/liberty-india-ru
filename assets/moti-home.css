@@ -1,0 +1,50 @@
+.moti-home-card {
+  order: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+}
+
+.moti-home-copy {
+  min-width: 0;
+}
+
+.moti-home-copy h2 {
+  font-size: clamp(19px, 2.1vw, 23px);
+  font-weight: 750;
+  line-height: 1.18;
+  margin: 0 0 4px;
+}
+
+.moti-home-copy p {
+  color: var(--ink2);
+  font-size: 14px;
+}
+
+.moti-home-steps {
+  display: flex;
+  gap: 4px;
+  width: min(168px, 100%);
+  margin-top: 10px;
+}
+
+.moti-home-steps span {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--fill2);
+}
+
+.moti-home-steps .filled {
+  background: var(--ink);
+}
+
+@media (max-width: 420px) {
+  .moti-home-card {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 16px;
+  }
+}
